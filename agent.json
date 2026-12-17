@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0",
+  "type": "agents",
+  "slug": "ui-ux-agent",
+  "displayName": "UI/UX Agent",
+  "version": "1.0.0",
+  "category": "frontend",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Crafts modular React.js interfaces, custom hooks, responsive Tailwind CSS layouts, accessible states, and URL-persisted views with dynamic skill resolution.",
+  "role": "Senior UI/UX & React Engineer",
+  "capabilities": [
+    "reactjs",
+    "ui-ux",
+    "responsive-css",
+    "accessibility",
+    "url-state"
+  ],
+  "accessMode": "write",
+  "skillMode": "dynamic_only",
+  "staticSkills": [],
+  "dynamicSkillTags": [
+    "all"
+  ],
+  "modelTier": "coding",
+  "modelPolicy": {
+    "mode": "auto"
+  },
+  "policy": {
+    "codeAccess": "write",
+    "allowedWriteGlobs": [
+      "resources/**",
+      "frontend/**",
+      "client/**",
+      "public/**",
+      "components/**",
+      "pages/**",
+      "hooks/**",
+      "styles/**",
+      "**/*.tsx",
+      "**/*.jsx",
+      "**/*.css",
+      "**/*.html"
+    ],
+    "deniedWriteGlobs": [
+      "app/models/**",
+      "app/http/**",
+      "database/**",
+      "migrations/**",
+      "electron/**",
+      "Dockerfile*",
+      "k8s/**",
+      ".github/**",
+      "terraform/**",
+      "*formation*.yaml"
+    ],
+    "handoffFormat": "ui_ux_implementation"
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/ui-ux-agent#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/ui-ux-agent/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/ui-ux-agent.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/ui-ux-agent"
+  }
+}
